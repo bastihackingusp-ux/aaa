@@ -1,0 +1,10 @@
+[
+  {
+    "id": "dino",
+    "name": "Dino Chrome",
+    "type": "juego",
+    "img": "covers/dinogame.jpg",
+    "url": "dino.html",
+    "args": ""
+  }
+]

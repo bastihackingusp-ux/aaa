@@ -1,0 +1,9 @@
+[
+  {
+    "id": "xbox",
+    "name": "Xbox",
+    "type": "juego",
+    "img": "covers/xbox.png",
+    "url": "C:/Program Files/WindowsApps/Microsoft.GamingApp_2301.1001.5.0_x64__8wekyb3d8bbwe/XboxPcApp.exe"
+  }
+]

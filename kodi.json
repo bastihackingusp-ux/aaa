@@ -1,0 +1,9 @@
+[
+  {
+    "id": "kodi",
+    "name": "Kodi",
+    "type": "video",
+    "img": "covers/kodi.png",
+    "url": "C:/Program Files/Kodi/kodi.exe"
+  }
+]

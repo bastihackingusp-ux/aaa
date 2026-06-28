@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ubisoft",
+    "name": "Ubisoft Connect",
+    "type": "juego",
+    "img": "covers/ubisoft.png",
+    "url": "uplay://"
+  }
+]

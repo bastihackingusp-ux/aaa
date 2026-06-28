@@ -1,0 +1,9 @@
+[
+  {
+    "id": "steam",
+    "name": "Steam",
+    "type": "juego",
+    "img": "covers/steam.jpg",
+    "url": "steam://open/bigpicture"
+  }
+]
